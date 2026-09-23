@@ -27,11 +27,11 @@ Tired of your AI prompts being scattered everywhere? PromptBear helps you organi
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [用 Markdown 把組織知識標準化：Google 的 OKF（Open Knowledge Format）](https://eva813.github.io/2026/09/21/OKF-Open-Knowledge-Format/)
 - [刪掉你的 CLAUDE.md！別再堆了，定期重建才是正解](https://eva813.github.io/2026/08/28/Claude-Code-Delete-ClaudeMd/)
 - [JWT 做登入這件事：一篇 Gist 引發的整理](https://eva813.github.io/2026/08/15/Stop-Using-JWT-For-Sessions/)
 - [狠砍80％系統指令！Claude Code之父揭AI心法：別細寫Prompt了，時間要花在驗證](https://eva813.github.io/2026/08/07/Claude-Code-Prompt-Reduction/)
 - [Claude Code Skill 撰寫指南：Anthropic 工程師親授實戰心得](https://eva813.github.io/2026/08/05/Claude-Code-Skill-1/)
-- [JavaScript 的 Explicit Resource Management 筆記](https://eva813.github.io/2026/05/03/Explicit-Resource-Management/)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Languages and Tools:</h3>
