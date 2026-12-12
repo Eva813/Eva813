@@ -51,14 +51,20 @@ Keep your AI prompts in one place and insert them on any website.
 
 ## 🧰 Tech Stack
 
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,vite,html,css,sass,tailwind" alt="Vue, Nuxt, React, Next.js, TypeScript, Vite, HTML, CSS, Sass, Tailwind CSS" />
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,vite,html,css,sass,tailwind" alt="Frontend technologies" />
 
-**Backend & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=cloudflare,vercel,firebase,py" alt="Cloudflare, Vercel, Firebase, Python" />
+**Backend & Cloud**  
+<img src="https://skillicons.dev/icons?i=cloudflare,vercel,firebase,py" alt="Backend and cloud technologies" />
 
-**Testing & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=vitest,git" alt="Vitest, Git" /> · Playwright · Claude Code
+**Testing & Quality**  
+<img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" /> · Playwright
+
+**AI-assisted Development**  
+Claude Code · GitHub Copilot · ChatGPT
+
+**Version Control**  
+<img src="https://skillicons.dev/icons?i=git" alt="Git" />
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
