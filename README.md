@@ -68,11 +68,11 @@ Claude Code · GitHub Copilot · ChatGPT
 
 ## ✍️ Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Next.js 16.3 給 AI Agent 的開發工具：AGENTS.md、Skills 與驗證流程](https://eva813.github.io/2026/12/26/Next-js-16-3-AI-Dev-Tools/)
 - [用 Colab 免費 GPU 與 Breeze ASR 25，把錄音轉成正體中文逐字稿](https://eva813.github.io/2026/10/10/Colab-Breeze-ASR-25/)
 - [用 Markdown 把組織知識標準化：Google 的 OKF（Open Knowledge Format）](https://eva813.github.io/2026/09/21/OKF-Open-Knowledge-Format/)
 - [刪掉你的 CLAUDE.md！別再堆了，定期重建才是正解](https://eva813.github.io/2026/08/28/Claude-Code-Delete-ClaudeMd/)
 - [JWT 做登入這件事：一篇 Gist 引發的整理](https://eva813.github.io/2026/08/15/Stop-Using-JWT-For-Sessions/)
-- [狠砍80％系統指令！Claude Code之父揭AI心法：別細寫Prompt了，時間要花在驗證](https://eva813.github.io/2026/08/07/Claude-Code-Prompt-Reduction/)
 <!-- BLOG-POST-LIST:END -->
 
 <details>
